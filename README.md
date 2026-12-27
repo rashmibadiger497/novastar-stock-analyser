@@ -97,6 +97,10 @@ The app is deployed on Vercel at <https://v0-novastar.vercel.app>. The Vercel pr
 - Connect `/login` and `/signup` to a real auth backend and persist portfolios per user
 - Move indicator computation server-side and cache quote data
 
+## Contributors
+
+- **Rashmi Badiger** — [@rashmibadiger497](https://github.com/rashmibadiger497) · author and maintainer
+
 ## Disclaimer
 
 NovaStar is an educational project. Nothing shown in the app or this repository is investment advice.
